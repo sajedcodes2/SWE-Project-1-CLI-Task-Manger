@@ -62,12 +62,12 @@ questions = [
     },
     {
         "question": "What is Capital of Delaware ?",
-        "choices": ["Wilmington", "Flint", "Bronx", "New Haven"],
+        "choices": ["Wilmington", "Dover", "Bronx", "New Haven"],
         "answer_index": 1,
     },
     {
         "question": "What is Capital of Texas ?",
-        "choices": ["Bronx", "Brooklyn ", "Austin", "Bronx", "New Haven"],
+        "choices": ["Bronx", "Brooklyn ", "Austin", "New Haven"],
         "answer_index": 2,
     },
 ]
